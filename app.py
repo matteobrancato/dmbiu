@@ -112,7 +112,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Titolo principale
-st.markdown('<div class="main-title">📊 Daily Tracker</div>', unsafe_allow_html=True)
+st.markdown('<div class="main-title">📊 Daily Marco Bruno in Ufficio Tracker</div>', unsafe_allow_html=True)
 
 # Data odierna
 today = date.today()
@@ -129,7 +129,7 @@ st.markdown("---")
 col1, col2, col3 = st.columns([1, 2, 1])
 
 with col2:
-    st.subheader("Registra la tua risposta di oggi")
+    st.subheader("Oggi Marco Bruno si trova in ufficio?")
 
     # Mostra se è già stato registrato qualcosa oggi
     if today_key in data:
