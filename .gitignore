@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data file (optional - remove if you want to track data in git)
+# daily_data.json
+
+# Temp files
+tmpclaude-*
+nul
+
+# OS
+.DS_Store
+Thumbs.db
